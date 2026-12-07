@@ -1,0 +1,9 @@
+event_id,batch_id,product,timestamp,metric,value,unit
+E01,B001,prebiotic_soda,2026-12-07T09:00:00Z,temperature,4.2,C
+E02,B002,probiotic_water,2026-12-07T09:00:00Z,temperature,5.0,C
+E03,B003,botanical_fermented,2026-12-07T09:00:00Z,ph,3.5,pH
+E04,B004,functional_beverage,2026-12-07T09:00:00Z,temperature,8.1,C
+E05,B003,botanical_fermented,2026-12-07T09:05:00Z,ph,4.2,pH
+E06,B002,probiotic_water,2026-12-07T09:05:00Z,temperature,41,F
+E01,B001,prebiotic_soda,2026-12-07T09:00:00Z,temperature,4.2,C
+E07,B004,functional_beverage,2026-12-07T09:05:00Z,temperature,NaN,C

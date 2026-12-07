@@ -1,0 +1,6 @@
+{
+  "prebiotic_soda": {"temperature": {"unit": "C", "min": 2, "max": 7}},
+  "probiotic_water": {"temperature": {"unit": "C", "min": 2, "max": 7}},
+  "botanical_fermented": {"ph": {"unit": "pH", "min": 3, "max": 4}},
+  "functional_beverage": {"temperature": {"unit": "C", "min": 2, "max": 7}}
+}
